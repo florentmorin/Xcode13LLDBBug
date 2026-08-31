@@ -1,3 +1,5 @@
+
+
 # Static framework + LLDB bug with Xcode 13.3 & 13.4 : Bug fixed! 😊
 
 Since Xcode 13.3 and before Xcode 14 beta, a strange bug appears when trying to use a static framework / library with LLDB or when using CocoaPods with frameworks and static linkage.
@@ -129,6 +131,8 @@ post_integrate do |installer|
 end
 
 ```
+
+Run `pod install` to apply the hook.
 
 ## Tests results
 
